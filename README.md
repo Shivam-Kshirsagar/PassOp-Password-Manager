@@ -12,7 +12,7 @@ A secure and responsive password manager application built using React. This app
 - **Edit & Delete:** Manage your saved credentials easily.
 - **Responsive Design:** Works smoothly on both desktop and mobile devices.
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack.
 - **Frontend:** React (Vite)
 - **Styling:** Tailwind CSS / CSS
 - **Storage:** Browser Local Storage
