@@ -2,7 +2,7 @@
 
 A secure and responsive password manager application built using React. This app allows you to store, manage, and securely keep track of your passwords locally using the browser's Local Storage.
 
-## 🌐 Live Demo
+## 🌐 Live Demo.
 **[Click here to view the live project](https://Shivam-Kshirsagar.github.io/PassOp-Password-Manager/)**
 
 ## ✨ Features
